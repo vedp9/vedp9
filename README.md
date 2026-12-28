@@ -31,7 +31,7 @@ My background in data analytics, SQL, and data modeling shapes how I build: I st
 
 | Project | What it demonstrates |
 |---|---|
-| **[GTM Today](https://github.com/vedp9/gtm-today)** | One board for all GTM work across clients and campaigns — priority-ordered tasks, interruption capture, pull-based follow-ups, and per-client context cards. Standalone PWA, zero runtime dependencies, AI optional and off by default. |
+| **GTM Today** | One board for all GTM work across clients and campaigns — priority-ordered tasks, interruption capture, pull-based follow-ups, and per-client context cards. Standalone PWA, zero runtime dependencies, AI optional and off by default. |
 | **[FDE Demo Factory](https://github.com/vedp9/fde_demo_factory)** | Company URL in → evidence-backed AI/automation opportunities + a working PoC out. Built for Forward Deployed Engineers preparing for client meetings. FastAPI + React + Gemini structured outputs, facts strictly separated from inferences. |
 
 ## Featured AI Work
